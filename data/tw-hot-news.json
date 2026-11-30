@@ -1,80 +1,80 @@
 {
   "source": "GDELT",
   "summary": "近 24 小時從台灣媒體來源整理 12 則台股新聞，依 GDELT 混合相關度排序（包含來源受歡迎度）。點開原文核對發布日期與內容。",
-  "updated_at": "2026-11-27T04:29:12.721032Z",
+  "updated_at": "2026-11-30T03:40:15.370782Z",
   "period_hours": 24,
   "articles": [
     {
-      "title": "專家看盤 》 台股進入內資當家行情 ？ 量縮觀望 盤勢關鍵一次看 | 財經",
-      "url": "https://newtalk.tw/news/view/2026-11-27/1074001",
-      "source": "newtalk.tw",
-      "collected_at": "2026-11-27T02:15:00Z"
+      "title": "CPC , Formosa maintain fuel prices for 11th week",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/30/2003868602",
+      "source": "taipeitimes.com",
+      "collected_at": "2026-11-29T21:15:00Z"
     },
     {
-      "title": "專家看盤 》 感恩節效應發酵 ！ 台股量能恐降溫 買盤回溫族群來了 | 財經",
-      "url": "https://newtalk.tw/news/view/2026-11-26/1073834",
-      "source": "newtalk.tw",
-      "collected_at": "2026-11-26T05:15:00Z"
+      "title": "The Liberty Times Editorial : Assessing the local election fallout",
+      "url": "https://www.taipeitimes.com/News/editorials/archives/2026/11/30/2003868605",
+      "source": "taipeitimes.com",
+      "collected_at": "2026-11-29T16:45:00Z"
     },
     {
-      "title": "選前拚護盤 台股一度上漲150點 國巨強彈飆逾4 ％ - 財經",
-      "url": "https://www.chinatimes.com/realtimenews/20261127001352-260410",
-      "source": "chinatimes.com",
-      "collected_at": "2026-11-27T01:45:00Z"
-    },
-    {
-      "title": "開戶進場就臉綠 ！ 新手抱 「 這檔 」 虧近8萬撐不住 眾人見明細笑翻 ： 免驚 | 財經 | 三立新聞網 SETN . COM",
-      "url": "https://www.setn.com/news/1945648",
-      "source": "setn.com",
-      "collected_at": "2026-11-27T01:45:00Z"
-    },
-    {
-      "title": "黃仁勳回來卻戴上 「 治理手銬 」！ 7大QA解析輝達權力變局 、 台灣供應鏈前景",
-      "url": "https://www.bnext.com.tw/article/93232/jensen-huang-reinstated-nvidia-ai-supply-chain-podcast",
-      "source": "bnext.com.tw",
-      "collected_at": "2026-11-27T02:15:00Z"
-    },
-    {
-      "title": "快訊 ／ 台積電漲5元至2150 台股漲80點來到39232點 | ETtoday財經雲",
-      "url": "https://finance.ettoday.net/news/3279216",
+      "title": "快訊 ／ 信驊 「 王者歸來 」 亮燈收復萬元 高價股6檔觸漲停 | ETtoday財經雲",
+      "url": "https://finance.ettoday.net/news/3280724",
       "source": "finance.ettoday.net",
-      "collected_at": "2026-11-27T01:45:00Z"
+      "collected_at": "2026-11-30T01:45:00Z"
     },
     {
-      "title": "AI推升晶片投資布局 川普將出席台積電亞利桑那州新廠動土典禮 | 國際",
-      "url": "https://www.cna.com.tw/news/aopl/202611260094.aspx",
-      "source": "cna.com.tw",
-      "collected_at": "2026-11-26T05:15:00Z"
-    },
-    {
-      "title": "快訊 ／ 台股收漲956點 台積電跌5元至2145 | ETtoday財經雲",
-      "url": "https://finance.ettoday.net/news/3278905",
-      "source": "finance.ettoday.net",
-      "collected_at": "2026-11-26T06:15:00Z"
-    },
-    {
-      "title": "009826與0050絕非二選一 ！「 互補配置 」 關鍵 ： 全球分散底盤與台灣成長引擎 | 存股族愛ETF | 股市",
-      "url": "https://udn.com/news/story/123006/9903427",
-      "source": "udn.com",
-      "collected_at": "2026-11-26T05:45:00Z"
-    },
-    {
-      "title": "台積電供應鏈論壇登場 緊扣AI建廠增列全球支援評選",
-      "url": "https://n.yam.com/Article/20261127852785",
+      "title": "AI泡沫疑慮升溫 009816只挑賺錢公司 上市以來報酬贏0050",
+      "url": "https://n.yam.com/Article/20261129918570",
       "source": "n.yam.com",
-      "collected_at": "2026-11-27T01:45:00Z"
+      "collected_at": "2026-11-29T04:15:00Z"
     },
     {
-      "title": "掛牌首日大漲逾6 %！ 施羅德首檔主動式00419A買了誰 ？ 前十大持股揭曉 | 財經",
-      "url": "https://newtalk.tw/news/view/2026-11-26/1073861",
-      "source": "newtalk.tw",
-      "collected_at": "2026-11-26T05:15:00Z"
-    },
-    {
-      "title": "台股開盤 ／ 台積電漲5元 ！ 台股開盤平盤震盪 這些族群逆勢吸金 | 財經 | 三立新聞網 SETN . COM",
-      "url": "https://www.setn.com/news/1945591",
+      "title": "美股 「 23小時交易 」 12 / 7上路 ！ 白天就能下單 專家 ： 早上10點正面對決 | 財經",
+      "url": "https://www.setn.com/news/1947022",
       "source": "setn.com",
-      "collected_at": "2026-11-27T01:30:00Z"
+      "collected_at": "2026-11-29T21:15:00Z"
+    },
+    {
+      "title": "台股選後穩了 ？ 財經專家曝還有 「 3考題 」： 只考完第1科而已 | ETtoday財經雲",
+      "url": "https://finance.ettoday.net/news/3280461",
+      "source": "finance.ettoday.net",
+      "collected_at": "2026-11-29T07:15:00Z"
+    },
+    {
+      "title": "開盤 ／ 選後首交易日 ！ 台股噴漲逾1200點台積電上漲50元 、 信驊重登萬金 | 財經",
+      "url": "https://www.setn.com/news/1947079",
+      "source": "setn.com",
+      "collected_at": "2026-11-30T01:30:00Z"
+    },
+    {
+      "title": "大賣空Burry開始做多了 ？ 九合一選舉落幕首交易日 台股今迎多空對決 | 財經",
+      "url": "https://www.setn.com/news/1946824",
+      "source": "setn.com",
+      "collected_at": "2026-11-29T21:15:00Z"
+    },
+    {
+      "title": "快訊 ／ 台股40K回來了 ！ 選後首交易 大漲1170點來到40478點 | ETtoday財經雲",
+      "url": "https://finance.ettoday.net/news/3280714",
+      "source": "finance.ettoday.net",
+      "collected_at": "2026-11-30T01:45:00Z"
+    },
+    {
+      "title": "台股量縮至6 , 661億 年線前觀望氣氛濃 009803一週仍漲11 . 5 %",
+      "url": "https://n.yam.com/Article/20261130161863",
+      "source": "n.yam.com",
+      "collected_at": "2026-11-30T02:30:00Z"
+    },
+    {
+      "title": "黃仁勳回歸只是第一步 ！ 緊盯12 ／ 1聽證會 10檔腰斬股可望迎反彈 - 財經",
+      "url": "https://www.chinatimes.com/realtimenews/20261129000019-260410",
+      "source": "chinatimes.com",
+      "collected_at": "2026-11-29T13:45:00Z"
+    },
+    {
+      "title": "台股重返40K ！ 巴逆逆突曬單 「 該直接全停損 ？」 股民集體嗨爆",
+      "url": "https://www.ettoday.net/news/20261130/3280734.htm",
+      "source": "ettoday.net",
+      "collected_at": "2026-11-30T03:15:00Z"
     }
   ]
 }
