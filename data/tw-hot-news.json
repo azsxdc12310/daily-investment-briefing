@@ -1,80 +1,74 @@
 {
   "source": "GDELT",
-  "summary": "近 24 小時從台灣媒體來源整理 12 則台股新聞，依 GDELT 混合相關度排序（包含來源受歡迎度）。點開原文核對發布日期與內容。",
-  "updated_at": "2026-12-03T21:47:29.210648Z",
+  "summary": "近 24 小時從台灣媒體來源整理 11 則台股新聞，依 GDELT 混合相關度排序（包含來源受歡迎度）。點開原文核對發布日期與內容。",
+  "updated_at": "2026-12-04T11:13:11.446353Z",
   "period_hours": 24,
   "articles": [
     {
-      "title": "台積電跌15元至2295 台股翻紅漲21點後震盪 | ETtoday財經雲",
-      "url": "https://finance.ettoday.net/news/3282561",
+      "title": "Cabinet approves Longtan Science Park expansion",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/04/2003868833",
+      "source": "taipeitimes.com",
+      "collected_at": "2026-12-03T21:30:00Z"
+    },
+    {
+      "title": "台股收盤 ／ 台積電跌55元 ！ 台股開高殺低狂瀉1079點 資安股一枝獨秀 | 財經",
+      "url": "https://www.setn.com/news/1949282",
+      "source": "setn.com",
+      "collected_at": "2026-12-04T06:15:00Z"
+    },
+    {
+      "title": "龍科三期土地擴建拍板 是否進駐台積回應了 | 財經 | 三立新聞網 SETN . COM",
+      "url": "https://www.setn.com/news/1949505",
+      "source": "setn.com",
+      "collected_at": "2026-12-04T06:30:00Z"
+    },
+    {
+      "title": "外資一直賣超台積電的原因找到了 分析師 ： 可以用兩方式來買進 | 股市要聞 | 股市",
+      "url": "https://udn.com/news/story/7251/9919954",
+      "source": "udn.com",
+      "collected_at": "2026-12-04T04:30:00Z"
+    },
+    {
+      "title": "新聞眼 ／ 台積亞利桑那州擴廠 納入美國安布局 | 黃仁勳回歸輝達 | 全球",
+      "url": "https://udn.com/news/story/125066/9919063",
+      "source": "udn.com",
+      "collected_at": "2026-12-03T21:30:00Z"
+    },
+    {
+      "title": "台積電龍潭園區有解 拚2028年底進駐 | ETtoday財經雲",
+      "url": "https://finance.ettoday.net/news/3283201",
       "source": "finance.ettoday.net",
-      "collected_at": "2026-12-03T01:30:00Z"
+      "collected_at": "2026-12-04T01:30:00Z"
     },
     {
-      "title": "現在6折價 ！ 專家點名2檔可望重返0050 | ETtoday財經雲",
-      "url": "https://finance.ettoday.net/news/3282513",
+      "title": "快訊 ／ 台積電漲10元至2325 台股漲363點來到42406點 | ETtoday財經雲",
+      "url": "https://finance.ettoday.net/news/3283216",
       "source": "finance.ettoday.net",
-      "collected_at": "2026-12-03T00:30:00Z"
+      "collected_at": "2026-12-04T01:30:00Z"
     },
     {
-      "title": "萊爾富羊年福袋抽 「 台積電股票2張 」！ 加碼300人開袋送10股 | 生活 | 三立新聞網 SETN . COM",
-      "url": "https://www.setn.com/news/1948808",
-      "source": "setn.com",
-      "collected_at": "2026-12-03T02:30:00Z"
+      "title": "新聞眼 ／ 龍科三期終拍板 … 政治算計 延誤半導體產業布局 | 科技產業 | 產經",
+      "url": "https://udn.com/news/story/7240/9919173",
+      "source": "udn.com",
+      "collected_at": "2026-12-03T21:30:00Z"
     },
     {
-      "title": "被動元件 「 這3檔 」 飆漲停 族群殺出重圍 ！ 僅 「 它 」 脫隊臉綠 | 財經 | 三立新聞網 SETN . COM",
-      "url": "https://www.setn.com/news/1948848",
-      "source": "setn.com",
-      "collected_at": "2026-12-03T03:30:00Z"
+      "title": "Taiwan headline news - Focus Taiwan",
+      "url": "https://focustaiwan.tw/society/202612040002",
+      "source": "focustaiwan.tw",
+      "collected_at": "2026-12-04T04:30:00Z"
     },
     {
-      "title": "AI概念股再遇賣壓 ！ 美股漲跌互見費半下挫2 . 59 ％、 台積電ADR下跌2 . 04 % | 財經",
-      "url": "https://newtalk.tw/news/view/2026-12-03/1075111",
-      "source": "newtalk.tw",
-      "collected_at": "2026-12-03T01:30:00Z"
+      "title": "00981A 、 加權指數 四檔靚 | 存股族愛ETF | 股市",
+      "url": "https://udn.com/news/story/123006/9918944",
+      "source": "udn.com",
+      "collected_at": "2026-12-03T21:30:00Z"
     },
     {
-      "title": "台股暴漲暴跌嚇壞小資族 ！ 它連結基金免開證券戶 定投搶50大企業商機 | 財經 | 三立新聞網 SETN . COM",
-      "url": "https://www.setn.com/news/1948737",
-      "source": "setn.com",
-      "collected_at": "2026-12-03T02:30:00Z"
-    },
-    {
-      "title": "告別傳統選舉 ！ 屏東議員張榮志推 「 陸戰之鬼 」 精神 催生政壇新生代 - 政治",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661383",
-      "source": "news.ltn.com.tw",
-      "collected_at": "2026-12-03T01:30:00Z"
-    },
-    {
-      "title": "鴻海電動車海外售價 「 新台幣破百萬 」！ 台灣入手比國外便宜10萬 | ETtoday車雲",
-      "url": "https://speed.ettoday.net/news/3282551",
-      "source": "speed.ettoday.net",
-      "collected_at": "2026-12-03T01:30:00Z"
-    },
-    {
-      "title": "陳玉珍急什麼 ？ 剛選上金門縣長就衝中國 學者揭背後算計 ： 獲國台辦認可 | 政治 | 三立新聞網 SETN . COM",
-      "url": "https://www.setn.com/news/1948760",
-      "source": "setn.com",
-      "collected_at": "2026-12-03T00:30:00Z"
-    },
-    {
-      "title": "台灣寵物保母平台毛小愛攜手日本SAE 2027年3月起日本專家來台培訓 資格課程將推繁中版",
-      "url": "https://n.yam.com/Article/20261203423058",
-      "source": "n.yam.com",
-      "collected_at": "2026-12-03T01:30:00Z"
-    },
-    {
-      "title": "「 造山者 」 盧森堡放映 展現台灣科技開創歷程 | 政治",
-      "url": "https://www.cna.com.tw/news/aipl/202612030019.aspx",
-      "source": "cna.com.tw",
-      "collected_at": "2026-12-03T00:30:00Z"
-    },
-    {
-      "title": "點名這三人 民進黨 ： 國民黨當選 「 台灣 」 民選首長 ， 馬上急著促統 ？ | 政治 | 三立新聞網 SETN . COM",
-      "url": "https://www.setn.com/news/1948806",
-      "source": "setn.com",
-      "collected_at": "2026-12-03T02:30:00Z"
+      "title": "牛皮股變飆股 ！ 專家點名5檔 「 抗震台股 」 | ETtoday財經雲",
+      "url": "https://finance.ettoday.net/news/3283203",
+      "source": "finance.ettoday.net",
+      "collected_at": "2026-12-04T01:30:00Z"
     }
   ]
 }
