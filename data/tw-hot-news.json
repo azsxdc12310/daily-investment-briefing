@@ -1,74 +1,80 @@
 {
   "source": "GDELT",
-  "summary": "近 24 小時從台灣媒體來源整理 11 則台股新聞，依 GDELT 混合相關度排序（包含來源受歡迎度）。點開原文核對發布日期與內容。",
-  "updated_at": "2026-12-04T11:13:11.446353Z",
+  "summary": "近 24 小時從台灣媒體來源整理 12 則台股新聞，依 GDELT 混合相關度排序（包含來源受歡迎度）。點開原文核對發布日期與內容。",
+  "updated_at": "2026-12-09T07:02:51.238114Z",
   "period_hours": 24,
   "articles": [
     {
-      "title": "Cabinet approves Longtan Science Park expansion",
-      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/04/2003868833",
+      "title": "Top 100 Taiwan business groups achieve record assets , revenue amid AI boom",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/09/2003869121",
       "source": "taipeitimes.com",
-      "collected_at": "2026-12-03T21:30:00Z"
+      "collected_at": "2026-12-08T17:15:00Z"
     },
     {
-      "title": "台股收盤 ／ 台積電跌55元 ！ 台股開高殺低狂瀉1079點 資安股一枝獨秀 | 財經",
-      "url": "https://www.setn.com/news/1949282",
+      "title": "Chip crunch deepens as demand expands , NXP says",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/09/2003869118",
+      "source": "taipeitimes.com",
+      "collected_at": "2026-12-08T17:15:00Z"
+    },
+    {
+      "title": "從 70 億美元開發案到台式便當 ， 直擊台積電赴美投資效應",
+      "url": "https://technews.tw/2026/12/09/tsmc-us-investment-impact-development-bento/",
+      "source": "technews.tw",
+      "collected_at": "2026-12-09T06:30:00Z"
+    },
+    {
+      "title": "The US AI advantage relies on hard power , not better tech",
+      "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/09/2003869128",
+      "source": "taipeitimes.com",
+      "collected_at": "2026-12-08T17:15:00Z"
+    },
+    {
+      "title": "快訊 ／ AI個股拖累大盤 ！ 費半 、 道瓊走低 台指期跌414點 | 財經 | 三立新聞網 SETN . COM",
+      "url": "https://www.setn.com/news/1951752",
       "source": "setn.com",
-      "collected_at": "2026-12-04T06:15:00Z"
+      "collected_at": "2026-12-08T17:15:00Z"
     },
     {
-      "title": "龍科三期土地擴建拍板 是否進駐台積回應了 | 財經 | 三立新聞網 SETN . COM",
-      "url": "https://www.setn.com/news/1949505",
+      "title": "川普揚言對晶片課高關稅 韓國 ： 赴美投資應由企業決定 | 國際",
+      "url": "https://www.cna.com.tw/news/aopl/202612090088.aspx",
+      "source": "cna.com.tw",
+      "collected_at": "2026-12-09T06:30:00Z"
+    },
+    {
+      "title": "川普揚言對晶片課高關稅 ， 韓國 ： 赴美投資應由企業決定",
+      "url": "https://technews.tw/2026/12/09/south-korean-trade-minister-says-us-chip-investment-decisions-should-be-left-to-firms/",
+      "source": "technews.tw",
+      "collected_at": "2026-12-09T06:30:00Z"
+    },
+    {
+      "title": "橋頭青年宅變移工宿舍 經濟部祭補救辦法 | 財經 | 三立新聞網 SETN . COM",
+      "url": "https://www.setn.com/news/1952073",
       "source": "setn.com",
-      "collected_at": "2026-12-04T06:30:00Z"
+      "collected_at": "2026-12-09T06:30:00Z"
     },
     {
-      "title": "外資一直賣超台積電的原因找到了 分析師 ： 可以用兩方式來買進 | 股市要聞 | 股市",
-      "url": "https://udn.com/news/story/7251/9919954",
+      "title": "Museum marks 400 years of Catholicism in Taiwan with exhibition",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869153",
+      "source": "taipeitimes.com",
+      "collected_at": "2026-12-08T17:15:00Z"
+    },
+    {
+      "title": "聯合報黑白集 ／ 選前武安侯 ， 選輸抹紅俠 | 社論 | 評論",
+      "url": "https://udn.com/news/story/7338/9928420",
       "source": "udn.com",
-      "collected_at": "2026-12-04T04:30:00Z"
+      "collected_at": "2026-12-08T17:15:00Z"
     },
     {
-      "title": "新聞眼 ／ 台積亞利桑那州擴廠 納入美國安布局 | 黃仁勳回歸輝達 | 全球",
-      "url": "https://udn.com/news/story/125066/9919063",
-      "source": "udn.com",
-      "collected_at": "2026-12-03T21:30:00Z"
+      "title": "Cooler temperatures , rain expected , CWA says",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869152",
+      "source": "taipeitimes.com",
+      "collected_at": "2026-12-08T17:15:00Z"
     },
     {
-      "title": "台積電龍潭園區有解 拚2028年底進駐 | ETtoday財經雲",
-      "url": "https://finance.ettoday.net/news/3283201",
-      "source": "finance.ettoday.net",
-      "collected_at": "2026-12-04T01:30:00Z"
-    },
-    {
-      "title": "快訊 ／ 台積電漲10元至2325 台股漲363點來到42406點 | ETtoday財經雲",
-      "url": "https://finance.ettoday.net/news/3283216",
-      "source": "finance.ettoday.net",
-      "collected_at": "2026-12-04T01:30:00Z"
-    },
-    {
-      "title": "新聞眼 ／ 龍科三期終拍板 … 政治算計 延誤半導體產業布局 | 科技產業 | 產經",
-      "url": "https://udn.com/news/story/7240/9919173",
-      "source": "udn.com",
-      "collected_at": "2026-12-03T21:30:00Z"
-    },
-    {
-      "title": "Taiwan headline news - Focus Taiwan",
-      "url": "https://focustaiwan.tw/society/202612040002",
-      "source": "focustaiwan.tw",
-      "collected_at": "2026-12-04T04:30:00Z"
-    },
-    {
-      "title": "00981A 、 加權指數 四檔靚 | 存股族愛ETF | 股市",
-      "url": "https://udn.com/news/story/123006/9918944",
-      "source": "udn.com",
-      "collected_at": "2026-12-03T21:30:00Z"
-    },
-    {
-      "title": "牛皮股變飆股 ！ 專家點名5檔 「 抗震台股 」 | ETtoday財經雲",
-      "url": "https://finance.ettoday.net/news/3283203",
-      "source": "finance.ettoday.net",
-      "collected_at": "2026-12-04T01:30:00Z"
+      "title": "Taiwan drone sector needs integrated solutions for growth , ITRI analyst says",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/09/2003869119",
+      "source": "taipeitimes.com",
+      "collected_at": "2026-12-08T17:15:00Z"
     }
   ]
 }
