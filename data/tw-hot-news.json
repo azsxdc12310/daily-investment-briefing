@@ -1,80 +1,20 @@
 {
   "source": "GDELT",
-  "summary": "近 24 小時從台灣媒體來源整理 12 則台股新聞，依 GDELT 混合相關度排序（包含來源受歡迎度）。點開原文核對發布日期與內容。",
-  "updated_at": "2026-12-09T07:02:51.238114Z",
+  "summary": "近 24 小時從台灣媒體來源整理 2 則台股新聞，依 GDELT 混合相關度排序（包含來源受歡迎度）。點開原文核對發布日期與內容。",
+  "updated_at": "2026-12-12T11:56:58.149581Z",
   "period_hours": 24,
   "articles": [
     {
-      "title": "Top 100 Taiwan business groups achieve record assets , revenue amid AI boom",
-      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/09/2003869121",
-      "source": "taipeitimes.com",
-      "collected_at": "2026-12-08T17:15:00Z"
+      "title": "青年行動成就一件好事 慈濟賦能開啟萬千可能",
+      "url": "https://n.yam.com/Article/20261212524706",
+      "source": "n.yam.com",
+      "collected_at": "2026-12-12T08:30:00Z"
     },
     {
-      "title": "Chip crunch deepens as demand expands , NXP says",
-      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/09/2003869118",
-      "source": "taipeitimes.com",
-      "collected_at": "2026-12-08T17:15:00Z"
-    },
-    {
-      "title": "從 70 億美元開發案到台式便當 ， 直擊台積電赴美投資效應",
-      "url": "https://technews.tw/2026/12/09/tsmc-us-investment-impact-development-bento/",
-      "source": "technews.tw",
-      "collected_at": "2026-12-09T06:30:00Z"
-    },
-    {
-      "title": "The US AI advantage relies on hard power , not better tech",
-      "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/09/2003869128",
-      "source": "taipeitimes.com",
-      "collected_at": "2026-12-08T17:15:00Z"
-    },
-    {
-      "title": "快訊 ／ AI個股拖累大盤 ！ 費半 、 道瓊走低 台指期跌414點 | 財經 | 三立新聞網 SETN . COM",
-      "url": "https://www.setn.com/news/1951752",
-      "source": "setn.com",
-      "collected_at": "2026-12-08T17:15:00Z"
-    },
-    {
-      "title": "川普揚言對晶片課高關稅 韓國 ： 赴美投資應由企業決定 | 國際",
-      "url": "https://www.cna.com.tw/news/aopl/202612090088.aspx",
-      "source": "cna.com.tw",
-      "collected_at": "2026-12-09T06:30:00Z"
-    },
-    {
-      "title": "川普揚言對晶片課高關稅 ， 韓國 ： 赴美投資應由企業決定",
-      "url": "https://technews.tw/2026/12/09/south-korean-trade-minister-says-us-chip-investment-decisions-should-be-left-to-firms/",
-      "source": "technews.tw",
-      "collected_at": "2026-12-09T06:30:00Z"
-    },
-    {
-      "title": "橋頭青年宅變移工宿舍 經濟部祭補救辦法 | 財經 | 三立新聞網 SETN . COM",
-      "url": "https://www.setn.com/news/1952073",
-      "source": "setn.com",
-      "collected_at": "2026-12-09T06:30:00Z"
-    },
-    {
-      "title": "Museum marks 400 years of Catholicism in Taiwan with exhibition",
-      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869153",
-      "source": "taipeitimes.com",
-      "collected_at": "2026-12-08T17:15:00Z"
-    },
-    {
-      "title": "聯合報黑白集 ／ 選前武安侯 ， 選輸抹紅俠 | 社論 | 評論",
-      "url": "https://udn.com/news/story/7338/9928420",
-      "source": "udn.com",
-      "collected_at": "2026-12-08T17:15:00Z"
-    },
-    {
-      "title": "Cooler temperatures , rain expected , CWA says",
-      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869152",
-      "source": "taipeitimes.com",
-      "collected_at": "2026-12-08T17:15:00Z"
-    },
-    {
-      "title": "Taiwan drone sector needs integrated solutions for growth , ITRI analyst says",
-      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/09/2003869119",
-      "source": "taipeitimes.com",
-      "collected_at": "2026-12-08T17:15:00Z"
+      "title": "富宇天湖 ‧ 3 - 4房 ・ 即將落成 竹科寶山畔森活圈",
+      "url": "https://n.yam.com/Article/20261212536007",
+      "source": "n.yam.com",
+      "collected_at": "2026-12-12T01:30:00Z"
     }
   ]
 }
