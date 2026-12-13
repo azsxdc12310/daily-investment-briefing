@@ -1,20 +1,80 @@
 {
   "source": "GDELT",
-  "summary": "近 24 小時從台灣媒體來源整理 2 則台股新聞，依 GDELT 混合相關度排序（包含來源受歡迎度）。點開原文核對發布日期與內容。",
-  "updated_at": "2026-12-12T11:56:58.149581Z",
+  "summary": "近 24 小時從台灣媒體來源整理 12 則台股新聞，依 GDELT 混合相關度排序（包含來源受歡迎度）。點開原文核對發布日期與內容。",
+  "updated_at": "2026-12-13T09:45:13.772058Z",
   "period_hours": 24,
   "articles": [
     {
-      "title": "青年行動成就一件好事 慈濟賦能開啟萬千可能",
-      "url": "https://n.yam.com/Article/20261212524706",
-      "source": "n.yam.com",
-      "collected_at": "2026-12-12T08:30:00Z"
+      "title": "台積電擴張美國 仍守 「 台灣先量產 」 策略",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5671189",
+      "source": "ec.ltn.com.tw",
+      "collected_at": "2026-12-13T03:00:00Z"
     },
     {
-      "title": "富宇天湖 ‧ 3 - 4房 ・ 即將落成 竹科寶山畔森活圈",
-      "url": "https://n.yam.com/Article/20261212536007",
-      "source": "n.yam.com",
-      "collected_at": "2026-12-12T01:30:00Z"
+      "title": "輝達 、 超微搶破頭 魏哲家 ： 2027年供需缺口仍難料",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5671187",
+      "source": "ec.ltn.com.tw",
+      "collected_at": "2026-12-13T03:00:00Z"
+    },
+    {
+      "title": "台達談 AI 資料中心缺電 ： 800 伏高壓直流 、 垂直供電 、 晶背供電如何改變供電架構 ？ ｜未來商務",
+      "url": "https://fc.bnext.com.tw/articles/view/5108",
+      "source": "fc.bnext.com.tw",
+      "collected_at": "2026-12-13T03:00:00Z"
+    },
+    {
+      "title": "防詐不只靠宣導 台師大跨界推防詐教育 10套桌遊免費授權使用 | 大學研究所 | 文教",
+      "url": "https://udn.com/news/story/6928/9937049",
+      "source": "udn.com",
+      "collected_at": "2026-12-13T03:00:00Z"
+    },
+    {
+      "title": "明道 、 吳克群後又一人 ！ 伊能靜現身中國文聯大會合照曝光",
+      "url": "https://ent.ltn.com.tw/news/breakingnews/5671340",
+      "source": "ent.ltn.com.tw",
+      "collected_at": "2026-12-13T03:00:00Z"
+    },
+    {
+      "title": "國民黨張嘉郡輸掉雲林 ！ 下一步 ？ 謝寒冰點出張家 「 未來2關鍵 」 | 政治 | 三立新聞網 SETN . COM",
+      "url": "https://www.setn.com/news/1954945",
+      "source": "setn.com",
+      "collected_at": "2026-12-13T03:00:00Z"
+    },
+    {
+      "title": "壘球 ／ 2026企業女壘聯賽頒獎典禮 福添福嘉南鷹2連霸 李思詩年度MVP | 綜合 | 運動",
+      "url": "https://udn.com/news/story/7005/9937054",
+      "source": "udn.com",
+      "collected_at": "2026-12-13T03:00:00Z"
+    },
+    {
+      "title": "「 鼎王崔董 」 億萬身價卻超親民 ！ 崔始源穿百元上衣台北趴趴走 網 ： 還以為要破萬 - 自由電子報iStyle時尚美妝頻道",
+      "url": "https://istyle.ltn.com.tw/article/41868",
+      "source": "istyle.ltn.com.tw",
+      "collected_at": "2026-12-13T03:00:00Z"
+    },
+    {
+      "title": "「 始源PAY 」 不是開玩笑 ！ 台灣之旅結束豪送員工i18 Pro 親筆中文信曝光 | 星聞",
+      "url": "https://www.setn.com/news/1954929",
+      "source": "setn.com",
+      "collected_at": "2026-12-13T03:00:00Z"
+    },
+    {
+      "title": "到阿里山玩身體不適獲照護 波蘭旅客寄跨國信感謝香林衛生室 - 生活",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5671312",
+      "source": "news.ltn.com.tw",
+      "collected_at": "2026-12-13T03:00:00Z"
+    },
+    {
+      "title": "到阿里山玩身體不適獲照護 波蘭旅客寄跨國信感謝香林衛生室 - 嘉義縣",
+      "url": "https://news.ltn.com.tw/news/ChiayiCounty/breakingnews/5671312",
+      "source": "news.ltn.com.tw",
+      "collected_at": "2026-12-13T03:00:00Z"
+    },
+    {
+      "title": "自由開講 》 問題不只在貧窮線 ， 更在這條線之外的門檻",
+      "url": "https://talk.ltn.com.tw/article/breakingnews/5670983",
+      "source": "talk.ltn.com.tw",
+      "collected_at": "2026-12-13T03:00:00Z"
     }
   ]
 }
