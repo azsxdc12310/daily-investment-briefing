@@ -1,80 +1,80 @@
 {
   "source": "GDELT",
   "summary": "近 24 小時從台灣媒體來源整理 12 則台股新聞，依 GDELT 混合相關度排序（包含來源受歡迎度）。點開原文核對發布日期與內容。",
-  "updated_at": "2026-12-17T02:43:53.366656Z",
+  "updated_at": "2026-12-18T01:43:04.696113Z",
   "period_hours": 24,
   "articles": [
     {
-      "title": "台股開低走高震盪2099點 台積電領軍收漲764點 | 證券",
-      "url": "https://www.cna.com.tw/news/afe/202612160173.aspx",
+      "title": "台股狂飆1400點是護盤 ？ 周代運 「 一句話 」 點破關鍵 ： 護盤能拉亞股 ？ | 財經 | 三立新聞網 SETN . COM",
+      "url": "https://www.setn.com/news/1957429",
+      "source": "setn.com",
+      "collected_at": "2026-12-17T10:00:00Z"
+    },
+    {
+      "title": "央行 「 鴿派升息 」 陳奕光 ： 助穩匯率 、 封關倒數台股可望重返4萬 | 金融要聞 | 產經",
+      "url": "https://udn.com/news/story/7239/9946629",
+      "source": "udn.com",
+      "collected_at": "2026-12-17T10:00:00Z"
+    },
+    {
+      "title": "台灣寬尾鳳蝶野外結蛹羽化 林保署耗時10月完整影像紀錄 | 生活",
+      "url": "https://www.cna.com.tw/news/ahel/202612170187.aspx",
       "source": "cna.com.tw",
-      "collected_at": "2026-12-16T07:30:00Z"
+      "collected_at": "2026-12-17T10:00:00Z"
     },
     {
-      "title": "《 熱門族群 》 PCB上演破底翻 華通 、 金居等跌深股由黑轉紅 - 財經",
-      "url": "https://www.chinatimes.com/realtimenews/20261216002313-260410",
-      "source": "chinatimes.com",
-      "collected_at": "2026-12-16T05:30:00Z"
-    },
-    {
-      "title": "永豐金證券揭 「 馬年百大熱門股 」 台積電交易人數較蛇年成長84 % | 股市要聞 | 股市",
-      "url": "https://udn.com/news/story/7251/9943797",
-      "source": "udn.com",
-      "collected_at": "2026-12-16T07:30:00Z"
-    },
-    {
-      "title": "三三會理事長林伯豐 ： 央行不應再升息 核電占比應提高至三成以上 | 金融要聞 | 產經",
-      "url": "https://udn.com/news/story/7239/9943532",
-      "source": "udn.com",
-      "collected_at": "2026-12-16T05:30:00Z"
-    },
-    {
-      "title": "台股拉2千點V轉盤 「 殺人誅心 」 拆解散戶慘賠沒賺到心態 - 財經",
-      "url": "https://www.chinatimes.com/realtimenews/20261216002481-260410",
-      "source": "chinatimes.com",
-      "collected_at": "2026-12-16T05:30:00Z"
-    },
-    {
-      "title": "《 金融股 》 台中銀插旗馬來西亞新山 布局柔新經濟發展商機 - 財經",
-      "url": "https://www.chinatimes.com/realtimenews/20261216002465-260410",
-      "source": "chinatimes.com",
-      "collected_at": "2026-12-16T05:30:00Z"
-    },
-    {
-      "title": "美國 「 政 、 經 」 備忘錄 – 開欄文 - 時事論壇",
-      "url": "https://city.udn.com/2976/7295372?raid=7301531",
-      "source": "city.udn.com",
-      "collected_at": "2026-12-16T07:30:00Z"
-    },
-    {
-      "title": "出軌代價慘 ！ 黃仁勳 「 身家蒸發3 . 3兆 」 全球富豪榜跌到18名",
-      "url": "https://www.ettoday.net/news/20261216/3289736.htm",
-      "source": "ettoday.net",
-      "collected_at": "2026-12-16T07:30:00Z"
-    },
-    {
-      "title": "聯準會2027下半年有望重啟降息 後市先蹲後跳 、 股債雙漲 - 財經",
-      "url": "https://www.chinatimes.com/realtimenews/20261216001948-260410",
-      "source": "chinatimes.com",
-      "collected_at": "2026-12-16T05:30:00Z"
-    },
-    {
-      "title": "陳嘉偉喊 「 多蛙餘孽清除 」 破底翻 ！ 點破今日量縮僅8千億 警告四大AI利空恐再破底 | 台股雜談 | 股市",
-      "url": "https://udn.com/news/story/12806/9943835",
-      "source": "udn.com",
-      "collected_at": "2026-12-16T07:30:00Z"
-    },
-    {
-      "title": "「 借殼上市 」 搞變相台獨 ？ 國台辦 ： 以武謀獨必遭迎頭痛擊 - 兩岸",
-      "url": "https://www.chinatimes.com/realtimenews/20261216002359-260409",
-      "source": "chinatimes.com",
-      "collected_at": "2026-12-16T05:30:00Z"
-    },
-    {
-      "title": "台灣小姐9歲才學中文 ！ 回台定居遇溝通障礙",
-      "url": "https://ent.ltn.com.tw/news/breakingnews/5674387",
+      "title": "捷克驚見 「 台灣飯店 」 老闆娘竟是中國人 酷上門實測結局曝光",
+      "url": "https://ent.ltn.com.tw/news/breakingnews/5676019",
       "source": "ent.ltn.com.tw",
-      "collected_at": "2026-12-16T05:30:00Z"
+      "collected_at": "2026-12-17T10:00:00Z"
+    },
+    {
+      "title": "國民黨敗選檢討19天 吳欣岱酸 ： 結論是台灣人不知感謝 ？ | 政治 | 三立新聞網 SETN . COM",
+      "url": "https://www.setn.com/news/1957448",
+      "source": "setn.com",
+      "collected_at": "2026-12-17T10:00:00Z"
+    },
+    {
+      "title": "央行升息半碼 … 邱達生 ： 台幣走弱是關鍵 傳產恐雪上加霜 | 金融要聞 | 產經",
+      "url": "https://udn.com/news/story/7239/9946688",
+      "source": "udn.com",
+      "collected_at": "2026-12-17T10:00:00Z"
+    },
+    {
+      "title": "蔣萬安稱兩岸機艦 「 對峙 」！ 梁文傑 ： 對保家衛國官兵不公平",
+      "url": "https://www.ettoday.net/news/20261217/3290587.htm",
+      "source": "ettoday.net",
+      "collected_at": "2026-12-17T10:00:00Z"
+    },
+    {
+      "title": "央行升息又鬆綁 ！ 房仲 ： 換屋族有福了 這兩族群受衝擊 | 金融要聞 | 產經",
+      "url": "https://udn.com/news/story/7239/9946676",
+      "source": "udn.com",
+      "collected_at": "2026-12-17T10:00:00Z"
+    },
+    {
+      "title": "熊本餐廳 「 禁台灣人 」 用餐 ！ 老闆親曝原因 ： 牙線棒留在餐盤",
+      "url": "https://www.ettoday.net/news/20261217/3290594.htm",
+      "source": "ettoday.net",
+      "collected_at": "2026-12-17T10:00:00Z"
+    },
+    {
+      "title": "貓下去敦北攜手米凱樂 在台第二間啤酒吧12月19日開幕",
+      "url": "https://n.yam.com/Article/20261217672076",
+      "source": "n.yam.com",
+      "collected_at": "2026-12-17T10:00:00Z"
+    },
+    {
+      "title": "歐力士160公里火球男大幅加薪56 ％ 山崎颯一郎曝留長髮原因 | ETtoday運動雲",
+      "url": "https://sports.ettoday.net/news/3290584",
+      "source": "sports.ettoday.net",
+      "collected_at": "2026-12-17T10:00:00Z"
+    },
+    {
+      "title": "後天冷空氣上看強烈冷氣團 全台有雨下探10度",
+      "url": "https://www.ettoday.net/news/20261217/3290559.htm",
+      "source": "ettoday.net",
+      "collected_at": "2026-12-17T10:00:00Z"
     }
   ]
 }
