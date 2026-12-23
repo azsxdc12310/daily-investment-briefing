@@ -1,80 +1,80 @@
 {
   "source": "GDELT",
   "summary": "近 24 小時從台灣媒體來源整理 12 則台股新聞，依 GDELT 混合相關度排序（包含來源受歡迎度）。點開原文核對發布日期與內容。",
-  "updated_at": "2026-12-18T01:43:04.696113Z",
+  "updated_at": "2026-12-23T02:50:08.525046Z",
   "period_hours": 24,
   "articles": [
     {
-      "title": "台股狂飆1400點是護盤 ？ 周代運 「 一句話 」 點破關鍵 ： 護盤能拉亞股 ？ | 財經 | 三立新聞網 SETN . COM",
-      "url": "https://www.setn.com/news/1957429",
-      "source": "setn.com",
-      "collected_at": "2026-12-17T10:00:00Z"
-    },
-    {
-      "title": "央行 「 鴿派升息 」 陳奕光 ： 助穩匯率 、 封關倒數台股可望重返4萬 | 金融要聞 | 產經",
-      "url": "https://udn.com/news/story/7239/9946629",
+      "title": "台灣國際品牌價值達170億美元創新高 這些科技品牌包辦前五名 | 科技產業 | 產經",
+      "url": "https://udn.com/news/story/7240/9954821",
       "source": "udn.com",
-      "collected_at": "2026-12-17T10:00:00Z"
+      "collected_at": "2026-12-22T04:00:00Z"
     },
     {
-      "title": "台灣寬尾鳳蝶野外結蛹羽化 林保署耗時10月完整影像紀錄 | 生活",
-      "url": "https://www.cna.com.tw/news/ahel/202612170187.aspx",
-      "source": "cna.com.tw",
-      "collected_at": "2026-12-17T10:00:00Z"
+      "title": "把吃到飽錢賺回來 ！ 饗食天堂母公司上市申購開跑 抽中爽賺5 . 65萬 - 財經",
+      "url": "https://www.chinatimes.com/realtimenews/20261222002027-260410",
+      "source": "chinatimes.com",
+      "collected_at": "2026-12-22T04:00:00Z"
     },
     {
-      "title": "捷克驚見 「 台灣飯店 」 老闆娘竟是中國人 酷上門實測結局曝光",
-      "url": "https://ent.ltn.com.tw/news/breakingnews/5676019",
-      "source": "ent.ltn.com.tw",
-      "collected_at": "2026-12-17T10:00:00Z"
+      "title": "智邦衰捲美國出口管制風暴 ！ 股價慘摜跌停 、 載板與CCL倒一片",
+      "url": "https://newtalk.tw/news/view/2026-12-22/1078217",
+      "source": "newtalk.tw",
+      "collected_at": "2026-12-22T06:30:00Z"
     },
     {
-      "title": "國民黨敗選檢討19天 吳欣岱酸 ： 結論是台灣人不知感謝 ？ | 政治 | 三立新聞網 SETN . COM",
-      "url": "https://www.setn.com/news/1957448",
-      "source": "setn.com",
-      "collected_at": "2026-12-17T10:00:00Z"
+      "title": "台灣願投資立陶宛8600萬歐元卻被要求改名 外交部 ： 沒有撤銷我駐處認可資格的打算",
+      "url": "https://newtalk.tw/news/view/2026-12-22/1078213",
+      "source": "newtalk.tw",
+      "collected_at": "2026-12-22T06:30:00Z"
     },
     {
-      "title": "央行升息半碼 … 邱達生 ： 台幣走弱是關鍵 傳產恐雪上加霜 | 金融要聞 | 產經",
-      "url": "https://udn.com/news/story/7239/9946688",
-      "source": "udn.com",
-      "collected_at": "2026-12-17T10:00:00Z"
+      "title": "零食下殺10元起 ！ 松山車站地下街 「 台日韓零食特賣會 」， 即起品出清搶便宜必衝｜食尚玩家",
+      "url": "https://supertaste.tvbs.com.tw/food/363059",
+      "source": "supertaste.tvbs.com.tw",
+      "collected_at": "2026-12-22T04:00:00Z"
     },
     {
-      "title": "蔣萬安稱兩岸機艦 「 對峙 」！ 梁文傑 ： 對保家衛國官兵不公平",
-      "url": "https://www.ettoday.net/news/20261217/3290587.htm",
-      "source": "ettoday.net",
-      "collected_at": "2026-12-17T10:00:00Z"
-    },
-    {
-      "title": "央行升息又鬆綁 ！ 房仲 ： 換屋族有福了 這兩族群受衝擊 | 金融要聞 | 產經",
-      "url": "https://udn.com/news/story/7239/9946676",
-      "source": "udn.com",
-      "collected_at": "2026-12-17T10:00:00Z"
-    },
-    {
-      "title": "熊本餐廳 「 禁台灣人 」 用餐 ！ 老闆親曝原因 ： 牙線棒留在餐盤",
-      "url": "https://www.ettoday.net/news/20261217/3290594.htm",
-      "source": "ettoday.net",
-      "collected_at": "2026-12-17T10:00:00Z"
-    },
-    {
-      "title": "貓下去敦北攜手米凱樂 在台第二間啤酒吧12月19日開幕",
-      "url": "https://n.yam.com/Article/20261217672076",
+      "title": "「 臺灣唐吉訶德 」 谷風出版社社長謝成忠辭世",
+      "url": "https://n.yam.com/Article/20261222344085",
       "source": "n.yam.com",
-      "collected_at": "2026-12-17T10:00:00Z"
+      "collected_at": "2026-12-22T06:30:00Z"
     },
     {
-      "title": "歐力士160公里火球男大幅加薪56 ％ 山崎颯一郎曝留長髮原因 | ETtoday運動雲",
-      "url": "https://sports.ettoday.net/news/3290584",
-      "source": "sports.ettoday.net",
-      "collected_at": "2026-12-17T10:00:00Z"
+      "title": "全台一片藍紫 ！ 聖誕節恐比想像中更冷 專家示警 ： 連中南部都很冷",
+      "url": "https://newtalk.tw/news/view/2026-12-22/1078201",
+      "source": "newtalk.tw",
+      "collected_at": "2026-12-22T06:30:00Z"
     },
     {
-      "title": "後天冷空氣上看強烈冷氣團 全台有雨下探10度",
-      "url": "https://www.ettoday.net/news/20261217/3290559.htm",
-      "source": "ettoday.net",
-      "collected_at": "2026-12-17T10:00:00Z"
+      "title": "009826逆勢漲 、 0050與正2走跌 ！ 費半下跌揭台股集中風險 全球分散更安心 | 存股族愛ETF | 股市",
+      "url": "https://udn.com/news/story/123006/9954896",
+      "source": "udn.com",
+      "collected_at": "2026-12-22T04:00:00Z"
+    },
+    {
+      "title": "人權館攜手捷克 Post Bellum 5位白色恐怖受難者口述影像登國際平台",
+      "url": "https://newtalk.tw/news/view/2026-12-22/1078224",
+      "source": "newtalk.tw",
+      "collected_at": "2026-12-22T06:30:00Z"
+    },
+    {
+      "title": "三代立院龍頭同框 ！ 韓國瑜夾在扁 、 游 、 王中間直喊壓力山大 - 政治",
+      "url": "https://www.chinatimes.com/realtimenews/20261222002203-260407",
+      "source": "chinatimes.com",
+      "collected_at": "2026-12-22T04:00:00Z"
+    },
+    {
+      "title": "台灣最強品牌是誰 ？ 華碩蟬聯第一 、 台達電成長居冠 、 明緯新進榜",
+      "url": "https://newtalk.tw/news/view/2026-12-22/1078219",
+      "source": "newtalk.tw",
+      "collected_at": "2026-12-22T06:30:00Z"
+    },
+    {
+      "title": "籃球 ／ 夢想家迎回211公分高砲塔 揚科維奇回鍋支援傷兵困境",
+      "url": "https://n.yam.com/Article/20261222569716",
+      "source": "n.yam.com",
+      "collected_at": "2026-12-22T06:30:00Z"
     }
   ]
 }
