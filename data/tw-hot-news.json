@@ -1,80 +1,80 @@
 {
   "source": "GDELT",
   "summary": "近 24 小時從台灣媒體來源整理 12 則台股新聞，依 GDELT 混合相關度排序（包含來源受歡迎度）。點開原文核對發布日期與內容。",
-  "updated_at": "2026-12-23T02:50:08.525046Z",
+  "updated_at": "2026-12-24T02:54:17.568977Z",
   "period_hours": 24,
   "articles": [
     {
-      "title": "台灣國際品牌價值達170億美元創新高 這些科技品牌包辦前五名 | 科技產業 | 產經",
-      "url": "https://udn.com/news/story/7240/9954821",
-      "source": "udn.com",
-      "collected_at": "2026-12-22T04:00:00Z"
-    },
-    {
-      "title": "把吃到飽錢賺回來 ！ 饗食天堂母公司上市申購開跑 抽中爽賺5 . 65萬 - 財經",
-      "url": "https://www.chinatimes.com/realtimenews/20261222002027-260410",
+      "title": "抄底訊號來了 ？ 外媒曝台積電2董事買進ADR 投資金額逾2600萬 - 財經",
+      "url": "https://www.chinatimes.com/realtimenews/20261224000043-260410",
       "source": "chinatimes.com",
-      "collected_at": "2026-12-22T04:00:00Z"
+      "collected_at": "2026-12-24T01:15:00Z"
     },
     {
-      "title": "智邦衰捲美國出口管制風暴 ！ 股價慘摜跌停 、 載板與CCL倒一片",
-      "url": "https://newtalk.tw/news/view/2026-12-22/1078217",
-      "source": "newtalk.tw",
-      "collected_at": "2026-12-22T06:30:00Z"
+      "title": "郭哲榮2 . 3億買0050再賠千萬 ！ 喊話 「 AI新危機 」 反而是大利多 | 財經 | 三立新聞網 SETN . COM",
+      "url": "https://www.setn.com/news/1960472",
+      "source": "setn.com",
+      "collected_at": "2026-12-23T21:15:00Z"
     },
     {
-      "title": "台灣願投資立陶宛8600萬歐元卻被要求改名 外交部 ： 沒有撤銷我駐處認可資格的打算",
-      "url": "https://newtalk.tw/news/view/2026-12-22/1078213",
-      "source": "newtalk.tw",
-      "collected_at": "2026-12-22T06:30:00Z"
-    },
-    {
-      "title": "零食下殺10元起 ！ 松山車站地下街 「 台日韓零食特賣會 」， 即起品出清搶便宜必衝｜食尚玩家",
-      "url": "https://supertaste.tvbs.com.tw/food/363059",
-      "source": "supertaste.tvbs.com.tw",
-      "collected_at": "2026-12-22T04:00:00Z"
-    },
-    {
-      "title": "「 臺灣唐吉訶德 」 谷風出版社社長謝成忠辭世",
-      "url": "https://n.yam.com/Article/20261222344085",
-      "source": "n.yam.com",
-      "collected_at": "2026-12-22T06:30:00Z"
-    },
-    {
-      "title": "全台一片藍紫 ！ 聖誕節恐比想像中更冷 專家示警 ： 連中南部都很冷",
-      "url": "https://newtalk.tw/news/view/2026-12-22/1078201",
-      "source": "newtalk.tw",
-      "collected_at": "2026-12-22T06:30:00Z"
-    },
-    {
-      "title": "009826逆勢漲 、 0050與正2走跌 ！ 費半下跌揭台股集中風險 全球分散更安心 | 存股族愛ETF | 股市",
-      "url": "https://udn.com/news/story/123006/9954896",
+      "title": "美中 貿易 晶片 | 搜尋結果 | 聯合新聞網",
+      "url": "https://udn.com/search/word/2/%E7%BE%8E%E4%B8%AD%20%E8%B2%BF%E6%98%93%20%E6%99%B6%E7%89%87",
       "source": "udn.com",
-      "collected_at": "2026-12-22T04:00:00Z"
+      "collected_at": "2026-12-24T01:15:00Z"
     },
     {
-      "title": "人權館攜手捷克 Post Bellum 5位白色恐怖受難者口述影像登國際平台",
-      "url": "https://newtalk.tw/news/view/2026-12-22/1078224",
-      "source": "newtalk.tw",
-      "collected_at": "2026-12-22T06:30:00Z"
+      "title": "日本美女議員公開挺台 ！ 矢板明夫揭 「 欣賞台灣原因 」： 與賴品妤有關 - 政治",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5682158",
+      "source": "news.ltn.com.tw",
+      "collected_at": "2026-12-24T01:15:00Z"
     },
     {
-      "title": "三代立院龍頭同框 ！ 韓國瑜夾在扁 、 游 、 王中間直喊壓力山大 - 政治",
-      "url": "https://www.chinatimes.com/realtimenews/20261222002203-260407",
-      "source": "chinatimes.com",
-      "collected_at": "2026-12-22T04:00:00Z"
+      "title": "【 美股盤後 】 美中貿易休兵延長半年 道瓊重返5萬點 、 費半反彈逾1 % | 國際",
+      "url": "https://news.ustv.com.tw/newsdetail/20261224A001001",
+      "source": "news.ustv.com.tw",
+      "collected_at": "2026-12-24T01:15:00Z"
     },
     {
-      "title": "台灣最強品牌是誰 ？ 華碩蟬聯第一 、 台達電成長居冠 、 明緯新進榜",
-      "url": "https://newtalk.tw/news/view/2026-12-22/1078219",
-      "source": "newtalk.tw",
-      "collected_at": "2026-12-22T06:30:00Z"
+      "title": "【 美股盤後 】 美中貿易休兵延長半年 道瓊重返5萬點 、 費半反彈逾1 % | 國際",
+      "url": "https://news.ustv.com.tw/newsdetail/20261224A001001?newsall=true&type=104",
+      "source": "news.ustv.com.tw",
+      "collected_at": "2026-12-24T01:15:00Z"
     },
     {
-      "title": "籃球 ／ 夢想家迎回211公分高砲塔 揚科維奇回鍋支援傷兵困境",
-      "url": "https://n.yam.com/Article/20261222569716",
-      "source": "n.yam.com",
-      "collected_at": "2026-12-22T06:30:00Z"
+      "title": "獨家 ／ 韓籍啦啦隊女神揭7年練習生辛酸 金泰希許願在台挑戰演戲 | 娛樂 | 三立新聞網 SETN . COM",
+      "url": "https://www.setn.com/news/1959809",
+      "source": "setn.com",
+      "collected_at": "2026-12-24T01:15:00Z"
+    },
+    {
+      "title": "新ETF怎麼選 ？ 阮慕驊揭2大投資趨勢 點名看好 「 10元新兵 」 | 財經 | 三立新聞網 SETN . COM",
+      "url": "https://www.setn.com/news/1960699",
+      "source": "setn.com",
+      "collected_at": "2026-12-23T14:30:00Z"
+    },
+    {
+      "title": "避塞車看這裡 ！ 彰化連假疏運 國1埔鹽系統匝道封閉時間出爐 - 生活",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5682183",
+      "source": "news.ltn.com.tw",
+      "collected_at": "2026-12-24T01:15:00Z"
+    },
+    {
+      "title": "避塞車看這裡 ！ 彰化連假疏運 國1埔鹽系統匝道封閉時間出爐 - 彰化縣",
+      "url": "https://news.ltn.com.tw/news/Changhua/breakingnews/5682183",
+      "source": "news.ltn.com.tw",
+      "collected_at": "2026-12-24T01:15:00Z"
+    },
+    {
+      "title": "寒流要來了 ！ 颱風論壇 ： 低溫恐探8度 前後溫差逾15度 - 生活",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5682160",
+      "source": "news.ltn.com.tw",
+      "collected_at": "2026-12-24T01:15:00Z"
+    },
+    {
+      "title": "平安夜暖如春 、 明起寒流大舉南下 ！ 賈新興 ： 空曠處恐下探6至8度 - 生活",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5682171",
+      "source": "news.ltn.com.tw",
+      "collected_at": "2026-12-24T01:15:00Z"
     }
   ]
 }
