@@ -1,80 +1,80 @@
 {
   "source": "GDELT",
   "summary": "近 24 小時從台灣媒體來源整理 12 則台股新聞，依 GDELT 混合相關度排序（包含來源受歡迎度）。點開原文核對發布日期與內容。",
-  "updated_at": "2026-12-24T02:54:17.568977Z",
+  "updated_at": "2026-12-25T02:44:14.060254Z",
   "period_hours": 24,
   "articles": [
     {
-      "title": "抄底訊號來了 ？ 外媒曝台積電2董事買進ADR 投資金額逾2600萬 - 財經",
-      "url": "https://www.chinatimes.com/realtimenews/20261224000043-260410",
-      "source": "chinatimes.com",
-      "collected_at": "2026-12-24T01:15:00Z"
+      "title": "台灣大哥大連10年獲運動推手獎 23年力推台灣好手征戰世界 - 熱門新訊",
+      "url": "https://market.ltn.com.tw/article/19207",
+      "source": "market.ltn.com.tw",
+      "collected_at": "2026-12-24T16:00:00Z"
     },
     {
-      "title": "郭哲榮2 . 3億買0050再賠千萬 ！ 喊話 「 AI新危機 」 反而是大利多 | 財經 | 三立新聞網 SETN . COM",
-      "url": "https://www.setn.com/news/1960472",
+      "title": "日本人吃不懂台灣芭樂 ！ ５種芭樂創意吃法 、 挑選技巧與保存方法一次看｜食尚玩家",
+      "url": "https://supertaste.tvbs.com.tw/hot/362985",
+      "source": "supertaste.tvbs.com.tw",
+      "collected_at": "2026-12-24T16:45:00Z"
+    },
+    {
+      "title": "平安夜反彈700點全是假象 ？ 陳嘉偉急補一半空單 下週一鎖定 「 這類股 」 | 財經",
+      "url": "https://www.setn.com/news/1961305",
       "source": "setn.com",
-      "collected_at": "2026-12-23T21:15:00Z"
+      "collected_at": "2026-12-24T16:00:00Z"
     },
     {
-      "title": "美中 貿易 晶片 | 搜尋結果 | 聯合新聞網",
-      "url": "https://udn.com/search/word/2/%E7%BE%8E%E4%B8%AD%20%E8%B2%BF%E6%98%93%20%E6%99%B6%E7%89%87",
-      "source": "udn.com",
-      "collected_at": "2026-12-24T01:15:00Z"
+      "title": "韓國女生Judy在台2間餐廳倒閉 ！ 崩潰道歉 「 我沒錢了 」 親揭3大致命傷",
+      "url": "https://star.setn.com/news/1961298",
+      "source": "star.setn.com",
+      "collected_at": "2026-12-24T16:00:00Z"
     },
     {
-      "title": "日本美女議員公開挺台 ！ 矢板明夫揭 「 欣賞台灣原因 」： 與賴品妤有關 - 政治",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5682158",
+      "title": "巫啟賢愛女高顏值曝 ！ 出道40年首度攻港都 邀正妹女兒同台助陣",
+      "url": "https://news.tvbs.com.tw/entertainment/music/4070243",
+      "source": "news.tvbs.com.tw",
+      "collected_at": "2026-12-24T16:45:00Z"
+    },
+    {
+      "title": "一年打1460針狂降至120次 ！ 66歲董座血糖失控險死 靠 「 AI智慧幫浦 」 奇蹟救命",
+      "url": "https://health.tvbs.com.tw/medical/368321",
+      "source": "health.tvbs.com.tw",
+      "collected_at": "2026-12-24T16:45:00Z"
+    },
+    {
+      "title": "林宸佑涉共諜案轉軌一般審判 遭橋頭地院駁回 ｜ 公視新聞 PNN",
+      "url": "https://news.pts.org.tw/article/841527",
+      "source": "news.pts.org.tw",
+      "collected_at": "2026-12-24T16:45:00Z"
+    },
+    {
+      "title": "平安夜迎聖嬰 台灣最古老天主堂萬金聖母聖殿報佳音 - 生活",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5683235",
       "source": "news.ltn.com.tw",
-      "collected_at": "2026-12-24T01:15:00Z"
+      "collected_at": "2026-12-24T16:00:00Z"
     },
     {
-      "title": "【 美股盤後 】 美中貿易休兵延長半年 道瓊重返5萬點 、 費半反彈逾1 % | 國際",
-      "url": "https://news.ustv.com.tw/newsdetail/20261224A001001",
-      "source": "news.ustv.com.tw",
-      "collected_at": "2026-12-24T01:15:00Z"
+      "title": "台南好Young搖滾耶誕演唱會 ！ 韓國男神玉澤演壓軸開唱",
+      "url": "https://news.tvbs.com.tw/entertainment/4070259",
+      "source": "news.tvbs.com.tw",
+      "collected_at": "2026-12-24T16:45:00Z"
     },
     {
-      "title": "【 美股盤後 】 美中貿易休兵延長半年 道瓊重返5萬點 、 費半反彈逾1 % | 國際",
-      "url": "https://news.ustv.com.tw/newsdetail/20261224A001001?newsall=true&type=104",
-      "source": "news.ustv.com.tw",
-      "collected_at": "2026-12-24T01:15:00Z"
+      "title": "台中平價韓式吃到飽 ！ 韓鄉韓國料理菜單 、 260元50款小菜吃到飽｜食尚玩家",
+      "url": "https://supertaste.tvbs.com.tw/food/362990",
+      "source": "supertaste.tvbs.com.tw",
+      "collected_at": "2026-12-24T16:45:00Z"
     },
     {
-      "title": "獨家 ／ 韓籍啦啦隊女神揭7年練習生辛酸 金泰希許願在台挑戰演戲 | 娛樂 | 三立新聞網 SETN . COM",
-      "url": "https://www.setn.com/news/1959809",
-      "source": "setn.com",
-      "collected_at": "2026-12-24T01:15:00Z"
+      "title": "日擬擴大與那國島軍事部署 因應中國潛在威脅 ｜ 公視新聞 PNN",
+      "url": "https://news.pts.org.tw/article/841540",
+      "source": "news.pts.org.tw",
+      "collected_at": "2026-12-24T16:45:00Z"
     },
     {
-      "title": "新ETF怎麼選 ？ 阮慕驊揭2大投資趨勢 點名看好 「 10元新兵 」 | 財經 | 三立新聞網 SETN . COM",
-      "url": "https://www.setn.com/news/1960699",
-      "source": "setn.com",
-      "collected_at": "2026-12-23T14:30:00Z"
-    },
-    {
-      "title": "避塞車看這裡 ！ 彰化連假疏運 國1埔鹽系統匝道封閉時間出爐 - 生活",
-      "url": "https://news.ltn.com.tw/news/life/breakingnews/5682183",
-      "source": "news.ltn.com.tw",
-      "collected_at": "2026-12-24T01:15:00Z"
-    },
-    {
-      "title": "避塞車看這裡 ！ 彰化連假疏運 國1埔鹽系統匝道封閉時間出爐 - 彰化縣",
-      "url": "https://news.ltn.com.tw/news/Changhua/breakingnews/5682183",
-      "source": "news.ltn.com.tw",
-      "collected_at": "2026-12-24T01:15:00Z"
-    },
-    {
-      "title": "寒流要來了 ！ 颱風論壇 ： 低溫恐探8度 前後溫差逾15度 - 生活",
-      "url": "https://news.ltn.com.tw/news/life/breakingnews/5682160",
-      "source": "news.ltn.com.tw",
-      "collected_at": "2026-12-24T01:15:00Z"
-    },
-    {
-      "title": "平安夜暖如春 、 明起寒流大舉南下 ！ 賈新興 ： 空曠處恐下探6至8度 - 生活",
-      "url": "https://news.ltn.com.tw/news/life/breakingnews/5682171",
-      "source": "news.ltn.com.tw",
-      "collected_at": "2026-12-24T01:15:00Z"
+      "title": "高雄觀光局高閔琳四年成績單 83 % 滿意度六都第一",
+      "url": "https://n.yam.com/Article/20261225209940",
+      "source": "n.yam.com",
+      "collected_at": "2026-12-24T16:45:00Z"
     }
   ]
 }
