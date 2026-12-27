@@ -1,80 +1,80 @@
 {
   "source": "GDELT",
   "summary": "近 24 小時從台灣媒體來源整理 12 則台股新聞，依 GDELT 混合相關度排序（包含來源受歡迎度）。點開原文核對發布日期與內容。",
-  "updated_at": "2026-12-25T02:44:14.060254Z",
+  "updated_at": "2026-12-27T01:49:44.501037Z",
   "period_hours": 24,
   "articles": [
     {
-      "title": "台灣大哥大連10年獲運動推手獎 23年力推台灣好手征戰世界 - 熱門新訊",
-      "url": "https://market.ltn.com.tw/article/19207",
-      "source": "market.ltn.com.tw",
-      "collected_at": "2026-12-24T16:00:00Z"
-    },
-    {
-      "title": "日本人吃不懂台灣芭樂 ！ ５種芭樂創意吃法 、 挑選技巧與保存方法一次看｜食尚玩家",
-      "url": "https://supertaste.tvbs.com.tw/hot/362985",
-      "source": "supertaste.tvbs.com.tw",
-      "collected_at": "2026-12-24T16:45:00Z"
-    },
-    {
-      "title": "平安夜反彈700點全是假象 ？ 陳嘉偉急補一半空單 下週一鎖定 「 這類股 」 | 財經",
-      "url": "https://www.setn.com/news/1961305",
-      "source": "setn.com",
-      "collected_at": "2026-12-24T16:00:00Z"
-    },
-    {
-      "title": "韓國女生Judy在台2間餐廳倒閉 ！ 崩潰道歉 「 我沒錢了 」 親揭3大致命傷",
-      "url": "https://star.setn.com/news/1961298",
-      "source": "star.setn.com",
-      "collected_at": "2026-12-24T16:00:00Z"
-    },
-    {
-      "title": "巫啟賢愛女高顏值曝 ！ 出道40年首度攻港都 邀正妹女兒同台助陣",
-      "url": "https://news.tvbs.com.tw/entertainment/music/4070243",
-      "source": "news.tvbs.com.tw",
-      "collected_at": "2026-12-24T16:45:00Z"
-    },
-    {
-      "title": "一年打1460針狂降至120次 ！ 66歲董座血糖失控險死 靠 「 AI智慧幫浦 」 奇蹟救命",
-      "url": "https://health.tvbs.com.tw/medical/368321",
-      "source": "health.tvbs.com.tw",
-      "collected_at": "2026-12-24T16:45:00Z"
-    },
-    {
-      "title": "林宸佑涉共諜案轉軌一般審判 遭橋頭地院駁回 ｜ 公視新聞 PNN",
-      "url": "https://news.pts.org.tw/article/841527",
+      "title": "與台斷交3年 宏國外長證實完成復交評估 ｜ 公視新聞 PNN",
+      "url": "https://news.pts.org.tw/article/841762",
       "source": "news.pts.org.tw",
-      "collected_at": "2026-12-24T16:45:00Z"
+      "collected_at": "2026-12-26T06:30:00Z"
     },
     {
-      "title": "平安夜迎聖嬰 台灣最古老天主堂萬金聖母聖殿報佳音 - 生活",
-      "url": "https://news.ltn.com.tw/news/life/breakingnews/5683235",
+      "title": "外省人也會講流利台語 研究揭世代差異 ： 從工具變身份認同",
+      "url": "https://www.ettoday.net/news/20261227/3295109.htm",
+      "source": "ettoday.net",
+      "collected_at": "2026-12-26T23:30:00Z"
+    },
+    {
+      "title": "台灣下一個明星產業 - 捕夢網 - udn部落格",
+      "url": "http://blog.udn.com/rocky8080/193315817",
+      "source": "blog.udn.com",
+      "collected_at": "2026-12-26T23:00:00Z"
+    },
+    {
+      "title": "國防部突PO 「 ㄅㄊㄨㄍㄏ 」 注音密碼 台灣人一看秒懂 ： 謝謝國軍 - 生活",
+      "url": "https://www.chinatimes.com/realtimenews/20261226001830-260405",
+      "source": "chinatimes.com",
+      "collected_at": "2026-12-26T06:30:00Z"
+    },
+    {
+      "title": "後藤駿太長文回憶在台一年 ！ 親曝兄弟曾慰留 喊話想再回台中 | ETtoday運動雲",
+      "url": "https://sports.ettoday.net/news/3295295",
+      "source": "sports.ettoday.net",
+      "collected_at": "2026-12-26T23:30:00Z"
+    },
+    {
+      "title": "星期專論 》 洋流遇上驚濤駭浪 - 政治 - 自由時報電子報",
+      "url": "https://news.ltn.com.tw/news/politics/paper/1783769",
       "source": "news.ltn.com.tw",
-      "collected_at": "2026-12-24T16:00:00Z"
+      "collected_at": "2026-12-26T23:30:00Z"
     },
     {
-      "title": "台南好Young搖滾耶誕演唱會 ！ 韓國男神玉澤演壓軸開唱",
-      "url": "https://news.tvbs.com.tw/entertainment/4070259",
-      "source": "news.tvbs.com.tw",
-      "collected_at": "2026-12-24T16:45:00Z"
+      "title": "12 / 27天氣預報 》 寒流還沒走 ！ 中南部今上看19度 、 北台明晨再凍6度 | 天氣預報 | 生活",
+      "url": "https://www.nownews.com/news/6903868",
+      "source": "nownews.com",
+      "collected_at": "2026-12-26T23:00:00Z"
     },
     {
-      "title": "台中平價韓式吃到飽 ！ 韓鄉韓國料理菜單 、 260元50款小菜吃到飽｜食尚玩家",
-      "url": "https://supertaste.tvbs.com.tw/food/362990",
-      "source": "supertaste.tvbs.com.tw",
-      "collected_at": "2026-12-24T16:45:00Z"
+      "title": "BESTie全員轉發台粉101聖誕點燈應援 多惠感動驚呼 ： 這是什麼超棒活動 | 日韓",
+      "url": "https://www.setn.com/news/1961907",
+      "source": "setn.com",
+      "collected_at": "2026-12-26T06:30:00Z"
     },
     {
-      "title": "日擬擴大與那國島軍事部署 因應中國潛在威脅 ｜ 公視新聞 PNN",
-      "url": "https://news.pts.org.tw/article/841540",
-      "source": "news.pts.org.tw",
-      "collected_at": "2026-12-24T16:45:00Z"
+      "title": "BESTie全員轉發台粉101聖誕點燈應援 多惠感動驚呼 ： 這是什麼超棒活動",
+      "url": "https://star.setn.com/news/1961907",
+      "source": "star.setn.com",
+      "collected_at": "2026-12-26T06:30:00Z"
     },
     {
-      "title": "高雄觀光局高閔琳四年成績單 83 % 滿意度六都第一",
-      "url": "https://n.yam.com/Article/20261225209940",
+      "title": "劉建國赴口湖 、 台西視察養殖防寒措施 雲林縣府發布寒害警報",
+      "url": "https://n.yam.com/Article/20261226174850",
       "source": "n.yam.com",
-      "collected_at": "2026-12-24T16:45:00Z"
+      "collected_at": "2026-12-26T06:30:00Z"
+    },
+    {
+      "title": "瑜海娛樂內鬥結束 ？ 子瑜堂哥傳遭踢出團隊 進軍華語市場也卡關 | 日韓 | 娛樂",
+      "url": "https://www.nownews.com/news/6903817",
+      "source": "nownews.com",
+      "collected_at": "2026-12-26T06:30:00Z"
+    },
+    {
+      "title": "寒流發威全台82人疑天冷猝死 今轉乾冷北部恐探6度以下",
+      "url": "https://www.ettoday.net/news/20261227/3295312.htm",
+      "source": "ettoday.net",
+      "collected_at": "2026-12-26T23:30:00Z"
     }
   ]
 }
