@@ -1,80 +1,80 @@
 {
   "source": "GDELT",
   "summary": "近 24 小時從台灣媒體來源整理 12 則台股新聞，依 GDELT 混合相關度排序（包含來源受歡迎度）。點開原文核對發布日期與內容。",
-  "updated_at": "2026-12-27T01:49:44.501037Z",
+  "updated_at": "2026-12-29T04:22:53.284788Z",
   "period_hours": 24,
   "articles": [
     {
-      "title": "與台斷交3年 宏國外長證實完成復交評估 ｜ 公視新聞 PNN",
-      "url": "https://news.pts.org.tw/article/841762",
-      "source": "news.pts.org.tw",
-      "collected_at": "2026-12-26T06:30:00Z"
+      "title": "Mergers to affect services of four banks",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/29/2003870238",
+      "source": "taipeitimes.com",
+      "collected_at": "2026-12-28T17:00:00Z"
     },
     {
-      "title": "外省人也會講流利台語 研究揭世代差異 ： 從工具變身份認同",
-      "url": "https://www.ettoday.net/news/20261227/3295109.htm",
-      "source": "ettoday.net",
-      "collected_at": "2026-12-26T23:30:00Z"
+      "title": "今日台股 》 權值股走勢分歧 ！ 台積電收平盤價 上沖下洗逾千點 ！ 台股終場下跌169點｜卡優新聞網",
+      "url": "https://www.cardu.com.tw/epoint/detail.php?67465",
+      "source": "cardu.com.tw",
+      "collected_at": "2026-12-28T07:00:00Z"
     },
     {
-      "title": "台灣下一個明星產業 - 捕夢網 - udn部落格",
-      "url": "http://blog.udn.com/rocky8080/193315817",
-      "source": "blog.udn.com",
-      "collected_at": "2026-12-26T23:00:00Z"
+      "title": "台股收跌170點 台積電收平盤價2120元 | ETtoday財經雲",
+      "url": "https://finance.ettoday.net/news/3295904",
+      "source": "finance.ettoday.net",
+      "collected_at": "2026-12-28T07:00:00Z"
     },
     {
-      "title": "國防部突PO 「 ㄅㄊㄨㄍㄏ 」 注音密碼 台灣人一看秒懂 ： 謝謝國軍 - 生活",
-      "url": "https://www.chinatimes.com/realtimenews/20261226001830-260405",
+      "title": "台股量縮至5 , 290億 、 收跌170點 外資 「 連3買 」 僅加碼14 . 66億",
+      "url": "https://newtalk.tw/news/view/2026-12-28/1079134",
+      "source": "newtalk.tw",
+      "collected_at": "2026-12-28T10:30:00Z"
+    },
+    {
+      "title": "台積電ADR奮力回升至平盤 台指期夜盤大漲644點 | 全球財經 | 全球",
+      "url": "https://udn.com/news/story/6811/9967558",
+      "source": "udn.com",
+      "collected_at": "2026-12-29T00:30:00Z"
+    },
+    {
+      "title": "台股開高一度漲逾500點 ！ 台積電領軍五大權值股反攻 信驊觸及萬元關卡 | 股市要聞 | 股市",
+      "url": "https://udn.com/news/story/7251/9967674",
+      "source": "udn.com",
+      "collected_at": "2026-12-29T01:30:00Z"
+    },
+    {
+      "title": "台股快要沒人玩 ？ 量能再探低 三大法人買超26億元 | 股市要聞 | 股市",
+      "url": "https://udn.com/news/story/7251/9966430",
+      "source": "udn.com",
+      "collected_at": "2026-12-28T07:30:00Z"
+    },
+    {
+      "title": "空軍大將陳嘉偉突喊 「 抄底做多 」 1原因預測大反彈 大票網傻眼 - 財經",
+      "url": "https://www.chinatimes.com/realtimenews/20261228004391-260410",
       "source": "chinatimes.com",
-      "collected_at": "2026-12-26T06:30:00Z"
+      "collected_at": "2026-12-28T17:00:00Z"
     },
     {
-      "title": "後藤駿太長文回憶在台一年 ！ 親曝兄弟曾慰留 喊話想再回台中 | ETtoday運動雲",
-      "url": "https://sports.ettoday.net/news/3295295",
-      "source": "sports.ettoday.net",
-      "collected_at": "2026-12-26T23:30:00Z"
+      "title": "台積電先進製程明年再漲 業界看好未來四年 「 價格不是問題 」 | 科技產業 | 產經",
+      "url": "https://udn.com/news/story/7240/9967294",
+      "source": "udn.com",
+      "collected_at": "2026-12-28T20:00:00Z"
     },
     {
-      "title": "星期專論 》 洋流遇上驚濤駭浪 - 政治 - 自由時報電子報",
-      "url": "https://news.ltn.com.tw/news/politics/paper/1783769",
-      "source": "news.ltn.com.tw",
-      "collected_at": "2026-12-26T23:30:00Z"
-    },
-    {
-      "title": "12 / 27天氣預報 》 寒流還沒走 ！ 中南部今上看19度 、 北台明晨再凍6度 | 天氣預報 | 生活",
-      "url": "https://www.nownews.com/news/6903868",
-      "source": "nownews.com",
-      "collected_at": "2026-12-26T23:00:00Z"
-    },
-    {
-      "title": "BESTie全員轉發台粉101聖誕點燈應援 多惠感動驚呼 ： 這是什麼超棒活動 | 日韓",
-      "url": "https://www.setn.com/news/1961907",
+      "title": "台股千點震盪失守3萬8 ！ 小資族零股狂掃這5檔 ： 00406A搶除息排名第二 | 財經",
+      "url": "https://www.setn.com/news/1962916",
       "source": "setn.com",
-      "collected_at": "2026-12-26T06:30:00Z"
+      "collected_at": "2026-12-28T09:00:00Z"
     },
     {
-      "title": "BESTie全員轉發台粉101聖誕點燈應援 多惠感動驚呼 ： 這是什麼超棒活動",
-      "url": "https://star.setn.com/news/1961907",
-      "source": "star.setn.com",
-      "collected_at": "2026-12-26T06:30:00Z"
+      "title": "Stocks falter on chip woes ; attack on Cuba lifts dollar",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/29/2003870239",
+      "source": "taipeitimes.com",
+      "collected_at": "2026-12-28T17:00:00Z"
     },
     {
-      "title": "劉建國赴口湖 、 台西視察養殖防寒措施 雲林縣府發布寒害警報",
-      "url": "https://n.yam.com/Article/20261226174850",
-      "source": "n.yam.com",
-      "collected_at": "2026-12-26T06:30:00Z"
-    },
-    {
-      "title": "瑜海娛樂內鬥結束 ？ 子瑜堂哥傳遭踢出團隊 進軍華語市場也卡關 | 日韓 | 娛樂",
-      "url": "https://www.nownews.com/news/6903817",
-      "source": "nownews.com",
-      "collected_at": "2026-12-26T06:30:00Z"
-    },
-    {
-      "title": "寒流發威全台82人疑天冷猝死 今轉乾冷北部恐探6度以下",
-      "url": "https://www.ettoday.net/news/20261227/3295312.htm",
-      "source": "ettoday.net",
-      "collected_at": "2026-12-26T23:30:00Z"
+      "title": "台積電慘遭駭客Gentlemen點名 ！ 囂張附上10天倒數計時器 產線受波及嗎 | 財經",
+      "url": "https://www.setn.com/news/1963276",
+      "source": "setn.com",
+      "collected_at": "2026-12-29T04:00:00Z"
     }
   ]
 }
