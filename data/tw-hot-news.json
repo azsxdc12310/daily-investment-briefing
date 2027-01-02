@@ -1,80 +1,68 @@
 {
   "source": "GDELT",
-  "summary": "近 24 小時從台灣媒體來源整理 12 則台股新聞，依 GDELT 混合相關度排序（包含來源受歡迎度）。點開原文核對發布日期與內容。",
-  "updated_at": "2026-12-29T04:22:53.284788Z",
+  "summary": "近 24 小時從台灣媒體來源整理 10 則台股新聞，依 GDELT 混合相關度排序（包含來源受歡迎度）。點開原文核對發布日期與內容。",
+  "updated_at": "2027-01-02T02:52:10.463918Z",
   "period_hours": 24,
   "articles": [
     {
-      "title": "Mergers to affect services of four banks",
-      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/29/2003870238",
+      "title": "Housing market subdued despite year - end buying",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2027/01/02/2003870471",
       "source": "taipeitimes.com",
-      "collected_at": "2026-12-28T17:00:00Z"
+      "collected_at": "2027-01-01T16:30:00Z"
     },
     {
-      "title": "今日台股 》 權值股走勢分歧 ！ 台積電收平盤價 上沖下洗逾千點 ！ 台股終場下跌169點｜卡優新聞網",
-      "url": "https://www.cardu.com.tw/epoint/detail.php?67465",
-      "source": "cardu.com.tw",
-      "collected_at": "2026-12-28T07:00:00Z"
+      "title": "TSMC contributes 48 % of Taiex 9 , 871 - point gain in 2026",
+      "url": "https://focustaiwan.tw/business/202701010012",
+      "source": "focustaiwan.tw",
+      "collected_at": "2027-01-01T09:45:00Z"
     },
     {
-      "title": "台股收跌170點 台積電收平盤價2120元 | ETtoday財經雲",
-      "url": "https://finance.ettoday.net/news/3295904",
-      "source": "finance.ettoday.net",
-      "collected_at": "2026-12-28T07:00:00Z"
-    },
-    {
-      "title": "台股量縮至5 , 290億 、 收跌170點 外資 「 連3買 」 僅加碼14 . 66億",
-      "url": "https://newtalk.tw/news/view/2026-12-28/1079134",
-      "source": "newtalk.tw",
-      "collected_at": "2026-12-28T10:30:00Z"
-    },
-    {
-      "title": "台積電ADR奮力回升至平盤 台指期夜盤大漲644點 | 全球財經 | 全球",
-      "url": "https://udn.com/news/story/6811/9967558",
-      "source": "udn.com",
-      "collected_at": "2026-12-29T00:30:00Z"
-    },
-    {
-      "title": "台股開高一度漲逾500點 ！ 台積電領軍五大權值股反攻 信驊觸及萬元關卡 | 股市要聞 | 股市",
-      "url": "https://udn.com/news/story/7251/9967674",
-      "source": "udn.com",
-      "collected_at": "2026-12-29T01:30:00Z"
-    },
-    {
-      "title": "台股快要沒人玩 ？ 量能再探低 三大法人買超26億元 | 股市要聞 | 股市",
-      "url": "https://udn.com/news/story/7251/9966430",
-      "source": "udn.com",
-      "collected_at": "2026-12-28T07:30:00Z"
-    },
-    {
-      "title": "空軍大將陳嘉偉突喊 「 抄底做多 」 1原因預測大反彈 大票網傻眼 - 財經",
-      "url": "https://www.chinatimes.com/realtimenews/20261228004391-260410",
-      "source": "chinatimes.com",
-      "collected_at": "2026-12-28T17:00:00Z"
-    },
-    {
-      "title": "台積電先進製程明年再漲 業界看好未來四年 「 價格不是問題 」 | 科技產業 | 產經",
-      "url": "https://udn.com/news/story/7240/9967294",
-      "source": "udn.com",
-      "collected_at": "2026-12-28T20:00:00Z"
-    },
-    {
-      "title": "台股千點震盪失守3萬8 ！ 小資族零股狂掃這5檔 ： 00406A搶除息排名第二 | 財經",
-      "url": "https://www.setn.com/news/1962916",
-      "source": "setn.com",
-      "collected_at": "2026-12-28T09:00:00Z"
-    },
-    {
-      "title": "Stocks falter on chip woes ; attack on Cuba lifts dollar",
-      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/29/2003870239",
+      "title": "EDITORIAL : Taiwan year in review - Taipei Times",
+      "url": "https://www.taipeitimes.com/News/editorials/archives/2027/01/02/2003870476",
       "source": "taipeitimes.com",
-      "collected_at": "2026-12-28T17:00:00Z"
+      "collected_at": "2027-01-01T16:30:00Z"
     },
     {
-      "title": "台積電慘遭駭客Gentlemen點名 ！ 囂張附上10天倒數計時器 產線受波及嗎 | 財經",
-      "url": "https://www.setn.com/news/1963276",
+      "title": "Taiwan dollar slumps almost 5 % against U . S . dollar in 2026",
+      "url": "https://focustaiwan.tw/business/202701010014",
+      "source": "focustaiwan.tw",
+      "collected_at": "2027-01-01T09:45:00Z"
+    },
+    {
+      "title": "台積電ADR月跌7 % 年終溢價4 . 4 %",
+      "url": "https://n.yam.com/Article/20270101942438",
+      "source": "n.yam.com",
+      "collected_at": "2027-01-01T04:00:00Z"
+    },
+    {
+      "title": "台股2026飆漲近萬點 2027挑戰連五紅 | 股市要聞 | 股市",
+      "url": "https://udn.com/news/story/7251/9974052",
+      "source": "udn.com",
+      "collected_at": "2027-01-01T05:30:00Z"
+    },
+    {
+      "title": "台積電法說會1 / 14登場 聚焦營運展望與資本支出 | 證券",
+      "url": "https://www.cna.com.tw/news/afe/202701010062.aspx",
+      "source": "cna.com.tw",
+      "collected_at": "2027-01-01T03:00:00Z"
+    },
+    {
+      "title": "2 , 400億股息助攻多頭 28家上市櫃春節封關前發放 | 股市要聞 | 股市",
+      "url": "https://udn.com/news/story/7251/9975453",
+      "source": "udn.com",
+      "collected_at": "2027-01-01T21:15:00Z"
+    },
+    {
+      "title": "2026持股可堪回首 ？ 新年選股最強10檔 | 財經 | 三立新聞網 SETN . COM",
+      "url": "https://www.setn.com/news/1964789",
       "source": "setn.com",
-      "collected_at": "2026-12-29T04:00:00Z"
+      "collected_at": "2027-01-01T04:30:00Z"
+    },
+    {
+      "title": "Groups seek protection of right to peaceful protest",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2027/01/02/2003870497",
+      "source": "taipeitimes.com",
+      "collected_at": "2027-01-01T16:30:00Z"
     }
   ]
 }
